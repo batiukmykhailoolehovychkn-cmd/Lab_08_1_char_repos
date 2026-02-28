@@ -1,0 +1,5 @@
+﻿  UnitTest_Lab_08_1_char.cpp
+C:\Users\User\source\repos\Lab_08_1_char\Lab_08_1_char\Lab_08_1_char.cpp(31,22): warning C4244: '=': conversion from '__int64' to 'int', possible loss of data
+  (compiling source file '/UnitTest_Lab_08_1_char.cpp')
+  
+  UnitTest_Lab_08_1_char.vcxproj -> C:\Users\User\source\repos\Lab_08_1_char\x64\Debug\UnitTest_Lab_08_1_char.dll
